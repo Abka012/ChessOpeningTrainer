@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ChessOpeningTrainer.Application/ChessOpeningTrainer.Application.csproj" />
+  <Project Path="ChessOpeningTrainer.Core/ChessOpeningTrainer.Core.csproj" />
+  <Project Path="ChessOpeningTrainer.Domain/ChessOpeningTrainer.Domain.csproj" />
+  <Project Path="ChessOpeningTrainer.Infrastructure/ChessOpeningTrainer.Infrastructure.csproj" />
+  <Project Path="ChessOpeningTrainer.Tests/ChessOpeningTrainer.Tests.csproj" />
+  <Project Path="ChessOpeningTrainer.Web/ChessOpeningTrainer.Web.csproj" />
+</Solution>
